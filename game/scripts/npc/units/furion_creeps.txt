@@ -1,0 +1,64 @@
+"DotaUnits"
+{	
+	"treants_f" 
+	{
+		"BaseClass" "npc_dota_creature" 
+		"Model" "models/items/furion/treant/supreme_gardener_treants/supreme_gardener_treants.vmdl"
+		"SoundSet" "n_creep_Melee" 
+		"ModelScale" "1" 
+		"Level" "1" 
+
+		"precache"
+		{
+			//"model"	"models/items/lycan/wolves/icewrack_pack/icewrack_pack.vmdl"
+            "model" "models/items/furion/treant/supreme_gardener_treants/supreme_gardener_treants.vmdl"
+			"soundfile" "soundevents/game_sounds_heroes/game_sounds_lycan.vsndevts"
+            "soundfile" "sounds/weapons/hero/enchantress/enchant_hero.vsnd"
+		}
+
+		"Ability1" "" 
+		"Ability2" "" 
+		"Ability3" "" 
+		"Ability4" "" 
+		"Ability5" "" 
+		"Ability6" "" 
+		"Ability7" "" 
+		"Ability8" "" 
+
+		"ArmorPhysical" "4" 
+		"MagicalResistance" "0" 
+
+		"AttackCapabilities" "DOTA_UNIT_CAP_MELEE_ATTACK"
+		"AttackDamageMin" "61" 
+		"AttackDamageMax" "65" 
+		"AttackRate" "1.15" 
+		"AttackAnimationPoint" "0.3" 
+		"AttackAcquisitionRange" "500" 
+		"AttackRange" "90" 
+
+		"BountyXP" "0" 
+		"BountyGoldMin" "0" 
+		"BountyGoldMax" "0" 
+
+		"MovementCapabilities" "DOTA_UNIT_CAP_MOVE_GROUND" 
+		"MovementSpeed" "300" 
+		"MovementTurnRate" "0.6" 
+
+		"StatusHealth" "250" 
+		"StatusHealthRegen" "0" 
+		"StatusMana" "100" 
+		"StatusManaRegen" "1" 
+
+		"TeamName" "DOTA_TEAM_GOODGUYS" 
+		"CombatClassAttack" "DOTA_COMBAT_CLASS_ATTACK_HERO"
+		"CombatClassDefend" "DOTA_COMBAT_CLASS_DEFEND_HERO"
+		"UnitRelationshipClass" "DOTA_NPC_UNIT_RELATIONSHIP_TYPE_DEFAULT"
+		"AttackType"    "normal"
+		"ArmorType"     "heavy" 
+
+		"VisionDaytimeRange" "0" 
+		"VisionNighttimeRange" "0" 
+
+		"HasInventory" "0" 
+	}
+}

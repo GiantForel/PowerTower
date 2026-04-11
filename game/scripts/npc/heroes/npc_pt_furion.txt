@@ -1,0 +1,80 @@
+"DotaHeroes"  
+	{
+	"npc_dota_hero_furion"
+	{
+		"override_hero"				"npc_dota_hero_furion"
+
+		"Role"		"Pusher,Nuker,Durable,Jungler,Escape"
+		"Rolelevels"	"2,1,1,3,1"
+		"Complexity"	"3"
+
+		"Ability1" "furion_summon_ts"	
+		"Ability2" "furion_frenzy_flask_ts"		
+		"Ability3" ""	
+		"Ability4" "generic_hidden" 	
+		"Ability5" "generic_hidden" 					
+		"Ability6"         ""
+		"Ability7"         ""
+		"Ability8"         ""
+		"Ability9"         ""					
+		"Ability10"         ""
+		"Ability11"         ""
+		"Ability12"         ""
+		"Ability13"         ""
+		"Ability14"         ""
+		"Ability15"         ""
+		"Ability16"         ""
+		"Ability17"         ""
+		"Ability25"         ""
+
+		"Facets"			""			
+
+		"AbilityLayout"	"4"
+
+		"ArmorPhysical" "4" 		
+		"MagicalResistance" "25"	
+
+		"AttackCapabilities" "DOTA_UNIT_CAP_RANGED_ATTACK"
+		"AttackDamageMin" "2" 
+		"AttackDamageMax" "22" 
+		"AttackRate" "1.9" 
+		"AttackAnimationPoint" "0.3" 
+		"AttackAcquisitionRange" "800" 
+		"AttackRange" "525" 
+		"ProjectileSpeed"   "1200"
+
+		"AttributePrimary"			"DOTA_ATTRIBUTE_INTELLECT"
+		"AttributeBaseStrength"		"15"										
+		"AttributeStrengthGain"		"3.0"										
+		"AttributeBaseIntelligence"	"25"										
+		"AttributeIntelligenceGain"	"4.0"										
+		"AttributeBaseAgility"		"12"										
+		"AttributeAgilityGain"		"1.6"	
+
+		"BountyXP" "0"
+		"BountyGoldMin" "0" 
+		"BountyGoldMax" "0" 
+
+		"MovementCapabilities" "DOTA_UNIT_CAP_MOVE_NONE" 
+		"MovementSpeed" "0" 
+		//"MovementSpeedBonus" "0"
+		"MovementTurnRate" "0.5" 
+
+		"StatusHealth" "500"
+		"StatusHealthRegen" "1.25" 
+		"StatusMana" "75" 
+		"StatusManaRegen" "0.25" 
+
+		"TeamName" "DOTA_TEAM_GOODGUYS" 
+		"CombatClassAttack" "DOTA_COMBAT_CLASS_ATTACK_HERO"
+		"CombatClassDefend" "DOTA_COMBAT_CLASS_DEFEND_HERO"
+		"UnitRelationshipClass" "DOTA_NPC_UNIT_RELATIONSHIP_TYPE_HERO"
+		"AttackType"    "hero"
+		"ArmorType"     "hero" 
+
+		"VisionDaytimeRange" "1200"
+		"VisionNighttimeRange" "900" 
+
+		"HasInventory" "1" 
+	}
+}

@@ -1,5 +1,7 @@
 {
     "compilerOptions": {
+        //add ignoreDeprecations
+        //"ignoreDeprecations": "6.0",
         "rootDir": ".",
         "outDir": "../../game/scripts/vscripts",
         "target": "esnext",

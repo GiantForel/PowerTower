@@ -1,5 +1,5 @@
+#base "abilities/npc_pt_furion.txt"
 #base "heroes/meepo.kv"
-
 "DOTAAbilities"
 {
 }

@@ -38,6 +38,7 @@ export class meepo_earthbind_ts_example extends BaseAbility {
         const distance = ((point - caster.GetAbsOrigin()) as Vector).Length();
 
         const radius = this.GetSpecialValueFor("radius");
+        
         this.particle = ParticleManager.CreateParticle(
             "particles/units/heroes/hero_meepo/meepo_earthbind_projectile_fx.vpcf",
             ParticleAttachment.CUSTOMORIGIN,

@@ -1,0 +1,81 @@
+"DotaAbilities"
+{
+    "furion_summon_ts"
+    {
+        // General
+		//----------------------------------------
+        "AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_AOE"
+		"BaseClass"					"ability_lua"
+		"AbilityTextureName"				"furion_force_of_nature"
+		"ScriptFile"					"abilities/heroes/furion/furion_summon_ts.lua"
+
+        // Stats
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"750"
+		"AbilityCastPoint"				"0.5 0.5 0.5 0.5"
+		"AbilityCooldown"				"37 37 37 37"
+		"AbilityManaCost"				"160 160 160 160"
+		
+        // Special
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"area_of_effect"		"150 225 300 375"
+			"max_treants"			"2 3 4 5"
+	        "duration"				"60 60 60 60"
+			"treant_health_tooltip"				"550"
+			"treant_min_dmg_tooltip"				"22"
+			"treant_max_dmg_tooltip"				"28"
+		}
+        //precache
+    
+    }
+
+	"furion_frenzy_flask_ts"
+    {
+
+		// Ability Technical Aspect
+		// base script folder	: scripts/vscripts
+		// base texture folder	: resource/flash3/images/spellicons
+		//-------------------------------------------------------------------------------------------------------------
+
+		"BaseClass"						"ability_lua"
+		"ScriptFile"					"abilities/heroes/furion/furion_frenzy_flask_ts.lua"
+		"AbilityTextureName"			"brewmaster_drunken_brawler"
+		"FightRecapLevel"				"1"
+		"MaxLevel"						"4"
+		
+		// Ability General
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityType"					"DOTA_ABILITY_TYPE_BASIC"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE | DOTA_ABILITY_BEHAVIOR_IGNORE_CHANNEL"
+		//"AbilityUnitTargetTeam"		"DOTA_UNIT_TARGET_TEAM_FRIENDLY	"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"SpellDispellableType"			"SPELL_DISPELLABLE_YES"
+		"AbilitySound"                  "sounds/searing_signet.vsnd"
+
+
+		// Ability Casting
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCastRange"				"0"
+		"AbilityCastPoint"				"0.0 0.0 0.0 0.0"
+
+
+		// Ability Resource
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityCooldown"				"10 9 8 7"
+		"AbilityManaCost"				"40 50 60 70"
+	
+		// Values
+		//-------------------------------------------------------------------------------------------------------------
+		"AbilityValues"
+		{
+			"bonus_flask_duration"          "12 15 17 25"
+			"bonus_attack_speed"			"40 50 60 70"
+			"bonus_incoming_damage_percent"			"50 11 9 7"
+		}
+		 "Modifiers"
+        {
+		}
+    }
+}
